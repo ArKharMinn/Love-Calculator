@@ -1,0 +1,19 @@
+.heart {
+  position: absolute;
+  bottom: 0;
+  font-size: 24px;
+  animation-name: floatUp;
+  animation-timing-function: ease-out;
+  animation-iteration-count: 1;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-300px) scale(1.5);
+    opacity: 0;
+  }
+}
